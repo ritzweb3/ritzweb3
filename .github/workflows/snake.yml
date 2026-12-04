@@ -20,7 +20,7 @@ jobs:
       - name: Generate Snake Animation
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Ekeocha-Jidechukwu
+          github_user_name: ritzweb3
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
